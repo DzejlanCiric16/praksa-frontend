@@ -3,20 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moja prva stranica</title>
+    <title>Struktura HTML</title>
 </head>
 <body>
-    <h1>Dobrodošli na moju stranicu</h1>
+    <header>
+        <a href="#">IDK Studio</a>
+        <nav>
+            <ul>
+                <li><a href="#pocetna">Početna</a></li>
+                <li><a href="#o-nama">O nama</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>Ovo je moja prva web stranica koju radim na praksi.</p>
+    <main>
+        <section id="pocetna">
+            <h1>Dobro došli</h1>
+            <p>Kratka poruka o tome čime se bavimo</p>
+            <a href="#o-nama">Saznaj vise</a>
+        </section>
 
-    <h2>Šta radim?</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavScript</li>
-        <li>Bootstrap</li>
-    </ul>
-    <img src="https://www.refontelearning.com/_next/image?url=https:%2F%2Fstorage.googleapis.com%2Fprod-refonteinfini-bucket%2Frefontelearning%2Fblogs%2F1747776293758_20250520_2221_Web%20Development%20Environment_simple_compose_01jvqs4bdeer99vhxha4bxeh4y.png&w=3840&q=75" alt="Opis slike" width="400">
+        <section id="o-nama">
+            <h2>O nama</h2>
+            <p>Ovdje ide tekst o firmi ili projektu.</p>
+        </section>
+    </main>
+
+    <footer id="kontakt">
+        <p>&copy; 2026 IDK Studio. Sva prava zadrzana.</p>
+    </footer>
+    
 </body>
 </html>
