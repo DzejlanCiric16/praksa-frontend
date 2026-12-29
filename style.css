@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    text-align: center;
+}
+
+header{
+    background-color: #1f2a44;
+    padding: 20px;
+}
+
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+}
+
+#o-nama ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.dugme {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #1f2a44;
+    color: white;
+    padding: 15px;
+}
