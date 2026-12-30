@@ -36,3 +36,8 @@ footer {
     color: white;
     padding: 15px;
 }
+body.tamno,
+body.tamno section {
+    background-color: #121212;
+    color: white;
+}
