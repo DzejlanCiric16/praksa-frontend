@@ -1,21 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IDK Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     
     <header>
-        <a href="#" class="logo">IDK Studio</a>
-        <nav>
-            <ul>
-                <li><a href="#pocetna">Početna</a></li>
-                <li><a href="#o-nama">O nama</a></li>
-                <li><a href="#kontakt">Kontakt</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">IDK Studio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meni">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="meni">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#pocetna">Početna</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#o-nama">O nama</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -26,10 +34,10 @@
             <a href="#o-nama" class="dugme">Saznaj više</a>
         </section>
         <section id="o-nama">
-            <h2>O Nama</h2>
+            <h2>O nama</h2>
             <p>Ovo je moja prva web stranica koju radim na praksi.</p>
             
-            <h3>Sta radim?</h3>
+            <h3>Šta radim?</h3>
             <ul>
                 <li>HTML</li>
                 <li>CSS</li>
@@ -38,12 +46,36 @@
             </ul>
             <img src="https://www.refontelearning.com/_next/image?url=https:%2F%2Fstorage.googleapis.com%2Fprod-refonteinfini-bucket%2Frefontelearning%2Fblogs%2F1747776293758_20250520_2221_Web%20Development%20Environment_simple_compose_01jvqs4bdeer99vhxha4bxeh4y.png&w=3840&q=75" alt="Web development" width="400">
         </section>
-            <footer id="kontakt">
-                <p>&copy; 2026 IDK Studio. Sva prava zadržana.</p>
-            </footer>
+            
             
 
-        
+       <section id="usluge" class="container">
+    <h2>Usluge</h2>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="card h-100"><div class="card-body">
+                <h5 class="card-title">Web Dizajn</h5>
+                <p class="card-text">Moderan izgled stranica.</p>
+            </div></div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100"><div class="card-body">
+                <h5 class="card-title">Izrada stranica</h5>
+                <p class="card-text">HTML, CSS I JavaScript</p>
+            </div></div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100"><div class="card-body">
+                <h5 class="card-title">Održavanje</h5>
+                <p class="card-text">Ažuriranje sadržaja.</p>
+            </div></div>
+        </div>
+    </div>
+</section> 
     </main>
+    <footer id="kontakt">
+                <p>&copy; 2026 IDK Studio. Sva prava zadržana.</p>
+            </footer>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
