@@ -41,3 +41,7 @@ body.tamno section {
     background-color: #121212;
     color: white;
 }
+
+.modal-content {
+    color: #222;
+}
